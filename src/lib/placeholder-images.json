@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "recommendation-placeholder",
+      "description": "A stylish flat lay of various makeup products on a marble surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1609451043305-745f798b51a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBmbGF0bGF5fGVufDB8fHx8MTc2NTcxMzU2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup flatlay"
+    }
+  ]
 }
